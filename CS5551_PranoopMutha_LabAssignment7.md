@@ -60,10 +60,22 @@ c) <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment7/blob/master/Documentation/GoogleKnowledgeGraphSearchMobile.png">
 
 ## `Google Knowledge Graph Example:`
-<img src="">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment7/blob/master/Documentation/GKS%20example.png">
 
 ## `Speech to Text Home Page:`
-<img src="">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment7/blob/master/Documentation/speechtotext.png">
 
 ## `Speech to Text Example:`
-<img src="">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment7/blob/master/Documentation/speechtotexteg.png">
+
+
+****YSlow Test****
+
+## `1. YSlow Home Page:`
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment7/blob/master/Documentation/YSlowHomePage.png">
+
+## `2. YSlow GoogleKnowlegeServices Page:`
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment7/blob/master/Documentation/YSlowGoogleKnowServices.png">
+
+## `3. YSlow Speech To Text Page:`
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment7/blob/master/Documentation/YSlowSpeechToText.png">
