@@ -12,7 +12,7 @@ up of GoogleKnowledgeSearch API and the SpeechToText API.In this assignment I ha
 The splash plugin is a graphical control element consisting a window containing an image or a logo or the current version of the software. It usually appears when a program or an application is loading. In a nutshell, it notifies the user that the app is loading, please wait. In this application, when we click the application we get the below screen before entering the Home Page. </p>
 
 > ## `Splash Plugin Screen:`
-> ## `<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment7/blob/master/Documentation/splash%20screen.png">`
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment7/blob/master/Documentation/splash%20screen.png">`
 
 
 
