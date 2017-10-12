@@ -71,7 +71,7 @@ c) <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment7/blob/master/Documentation/speechtotexteg.png">
 
 
-****<p>YSlow Test:</p>****
+# `YSlow Test:`
 The YSlow Test is used to analyze the performance of the HTML pages.
 
 ## `1. YSlow Home Page:`
