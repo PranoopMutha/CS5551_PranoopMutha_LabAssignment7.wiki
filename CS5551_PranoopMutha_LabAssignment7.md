@@ -7,7 +7,7 @@ up of GoogleKnowledgeSearch API and the SpeechToText API.In this assignment I ha
 * Yslow to analyze the performance of all the HTML pages.
 * Finally , deployed the application to the android device.
 
-<p>**Splash Plugin**:
+**<p>Splash Plugin**:
 The splash plugin is a graphical control element consisting a window containing an image or a logo or the current version of the software. It usually appears when a program or an application is loading. In a nutshell, it notifies the user that the app is loading, please wait. In this application, when we click the application we get the below screen before entering the Home Page. </p>
 
 
