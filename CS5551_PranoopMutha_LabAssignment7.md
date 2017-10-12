@@ -55,3 +55,15 @@ c) <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/
 ## `Google Knowledge Graph Example:`
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p4.PNG">
 
+****Mobile Implementation****
+## `Google Knowledge Graph Home Page:`
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment7/blob/master/Documentation/GoogleKnowledgeGraphSearchMobile.png">
+
+## `Google Knowledge Graph Example:`
+<img src="">
+
+## `Speech to Text Home Page:`
+<img src="">
+
+## `Speech to Text Example:`
+<img src="">
