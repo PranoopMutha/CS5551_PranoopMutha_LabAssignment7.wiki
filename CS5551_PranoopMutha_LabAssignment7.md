@@ -41,7 +41,7 @@ c) <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/STT1.png">
 
 
-****Ionic Implementation:****
+****<p>Ionic Implementation:</p>****
 
 ## `Speech to Text Home Page:`
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p2.PNG">
@@ -55,7 +55,9 @@ c) <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/
 ## `Google Knowledge Graph Example:`
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p4.PNG">
 
-****Mobile Implementation****
+
+
+****<p>Mobile Implementation:</p>****
 ## `Google Knowledge Graph Home Page:`
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment7/blob/master/Documentation/GoogleKnowledgeGraphSearchMobile.png">
 
@@ -69,7 +71,8 @@ c) <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment7/blob/master/Documentation/speechtotexteg.png">
 
 
-****YSlow Test****
+****<p>YSlow Test:</p>****
+The YSlow Test is used to analyze the performance of the HTML pages.
 
 ## `1. YSlow Home Page:`
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment7/blob/master/Documentation/YSlowHomePage.png">
