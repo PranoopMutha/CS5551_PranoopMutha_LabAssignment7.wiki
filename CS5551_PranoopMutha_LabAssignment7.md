@@ -1,1 +1,1 @@
-Ionic Application with Cordova Plugin Extension
+### **Ionic Application with Cordova Plugin Extension**
