@@ -1,1 +1,0 @@
-Pranoop Mutha_Lab Assignment 7_Cordova Plugin
