@@ -82,5 +82,5 @@ _**Step3:**_
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment7/blob/master/Documentation/speechtotext.png">
 
 ## `Speech to Text Example:`
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment7/blob/master/Documentation/speechtotexteg.png">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment7/blob/master/Documentation/speechtotexteg.PNG">
 
