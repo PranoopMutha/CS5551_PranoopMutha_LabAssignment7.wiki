@@ -41,7 +41,7 @@ c) <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/STT1.png">
 
 
-****Mobile Implementation:****
+****Ionic Implementation:****
 
 ## `Speech to Text Home Page:`
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment6/blob/master/Documentation/p2.PNG">
